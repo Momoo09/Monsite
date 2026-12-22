@@ -1,0 +1,87 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #1a237e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+h1 {
+    font-size: 35px;
+}
+
+h2 {
+    color: #0a19e9;
+}
+
+nav {
+    margin: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+.en-savoir-plus {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #1a237e;
+    color: white;
+}
+
+input, textarea {
+    padding: 10px;
+    width: 90%;
+}
+
+button {
+    background-color: #1a237e;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #1a237e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
